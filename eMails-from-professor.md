@@ -1,0 +1,4 @@
+I read through all your project proposals. Some are more challenging than others. I don't have specific comments for you at this point. But one thing to keep in mind is you should present an "interesting" story to me and the class in the end. Don't just try to get something easy done. You can ask me specific questions about your projects during these few weeks.
+
+Let me clarify my previous message. The semester project doesn't require you to implement any machine learning method; using existing software packages is allowed. Therefore, you'd better do a good job on problem formulating and analysis. For example, if you do classification, you may want to try multiple classifiers and show their comparative results. Also your results should provide some insights to the problem.
+All topics are interesting, but your execution depends.
