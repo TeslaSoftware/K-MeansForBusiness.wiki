@@ -2,3 +2,5 @@ I read through all your project proposals. Some are more challenging than others
 
 Let me clarify my previous message. The semester project doesn't require you to implement any machine learning method; using existing software packages is allowed. Therefore, you'd better do a good job on problem formulating and analysis. For example, if you do classification, you may want to try multiple classifiers and show their comparative results. Also your results should provide some insights to the problem.
 All topics are interesting, but your execution depends.
+
+We will have D-135 all for ourselves on May 27th for the final presentations. Let us start at 9:30am. Each team has 10 mins for presentation. Please hand in your hardcopy reports and submit electronically your report, slides, and self-written code before the lecture.
